@@ -1,0 +1,276 @@
+
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Poussin Doré</title>
+    <meta name="description" content="Poussin Doré - Production et vente de produits avicoles au Cameroun">
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" href="Support.html">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<script>
+document.getElementById("contactForm").addEventListener("submit", function(e) {
+    let nom = document.getElementById("nom").value.trim();
+    let email = document.getElementById("email").value.trim();
+    let message = document.getElementById("message").value.trim();
+
+    if (nom === "" || email === "" || message === "") {
+        e.preventDefault();
+        document.getElementById("msg").innerText = "Veuillez remplir tous les champs.";
+        document.getElementById("msg").style.color = "red";
+    } else {
+        document.getElementById("msg").innerText = "Envoi en cours...";
+    }
+});
+</script>
+
+<script>
+document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+    anchor.addEventListener('click', function (e) {
+        e.preventDefault();
+        document.querySelector(this.getAttribute('href')).scrollIntoView({
+            behavior: 'smooth'
+        });
+    });
+});
+</script>
+<body>
+
+<!-- HEADER -->
+<header class="header">
+    <div class="header-content">
+    <img src="images/logo.png" alt="Logo Poussin Doré" class="logo">
+    <h1>Poussin Doré</h1>
+    <p>Société avicole - Production, vente et livraison</p>
+</div>
+
+    <div class="lang">
+        <a href="#fr">FR</a> | <a href="Golden Chick.html">EN</a>
+    </div>
+</header>
+
+<!-- NAV -->
+<nav>
+    <ul>
+        <li><a href="#fr">Accueil</a></li>
+        <li><a href="#products">Produits & Services</a></li>
+        <li><a href="#contact">Contact</a></li>
+        <li><a href='/support'>Support</a></li>
+    </ul>
+</nav>
+
+<!-- HERO -->
+<div class="hero">
+    <img src="images/aviculture.jpg" alt="Ferme avicole">
+</div>
+
+
+</div>
+
+<!-- MAIN with ASIDE -->
+<main class="main-container">
+
+    <!--  PRINCIPAL containt -->
+    <div class="contenu-principal">
+
+        <section id="fr">
+            <h2>Qui sommes-nous ?</h2>
+            <p>
+                Poussin Doré est une société avicole dynamique et engagée, spécialisée dans la production,
+                la vente et la livraison de produits avicoles et alimentaires de haute qualité.
+            </p>
+            <p>
+                L’entreprise est située au Cameroun, dans la région de l’Ouest, département du Noun,
+                à Foumban, derrière l’Université des Beaux-Arts.
+            </p>
+            <p>
+                Nous disposons d’incubateurs performants et d’un broyeur-mélangeur industriel capable
+                de produire jusqu’à 5 tonnes d’aliments par heure, garantissant une disponibilité régulière.
+            </p>
+            <p>
+                Nous proposons également la vente et la livraison de fientes pour la fertilisation biologique.
+            </p>
+            <p>
+                Notre objectif est de lutter contre la sous-alimentation en rendant les protéines animales accessibles.
+            </p>
+        </section>
+<!---Our products and services-->
+        <h2>Nos produits et services</h2>
+
+        <section id="products" class="produits">
+            <article> 
+                <img src="images/poussins.jpg" alt="Poussins"> 
+                <h3>Poussins d’un jour</h3> 
+                <p>Poussin d'Doré vous offre des poussins élevés dans des conditions sanitaires rigoureusement contrôlées afin de garantir un excellent état de santé et un bon démarrage de l’élevage. Ils sont disponibles en différentes races et tailles, ce qui permet de répondre aux besoins spécifiques de chaque éleveur, qu’il soit débutant ou professionnel. En plus de la vente, nous offrons des conseils pratiques en matière d’élevage, d’alimentation et de soins, afin d’accompagner nos clients vers une production réussie et durable. Les poussins sont soigneusement conditionnés dans des emballages sécurisés, conçus pour assurer un transport sûr, réduire le stress des animaux et garantir leur arrivée en parfait état.</p> 
+                
+            </article> 
+
+            <article> 
+                <img src="images/poulets.jpg" alt="Poulets"> 
+                <img src="images/un-bon-poulet-de-chair.jpg" alt="Poulets"> 
+                <h3>Poulets de consommation</h3> 
+                <p>Nous proposons des poulets vivants ou prêts à consommer, afin de répondre aux besoins variés de notre clientèle. Nos volailles sont élevées dans des conditions optimales, respectant les normes d’hygiène et de bien-être animal, ce qui garantit une viande tendre, savoureuse et de haute qualité. Elles sont disponibles en différentes tailles et différents poids pour s’adapter à chaque demande, qu’il s’agisse d’un usage familial, commercial ou événementiel.
+
+Les produits prêts à consommer sont soigneusement emballés dans des conditions strictement hygiéniques afin d’assurer une fraîcheur maximale et une conservation sécurisée. Nous accompagnons également nos clients avec des conseils pratiques de préparation et de cuisson pour valoriser pleinement la qualité de la viande. Enfin, nous proposons des options de livraison flexibles et fiables, adaptées à vos besoins, afin de garantir un service rapide et satisfaisant.</p> 
+            </article> 
+            <article> 
+                <img src="images/aliment.jpg" alt="Aliments"> 
+                <h3>Aliments complets</h3>
+                <p>Poussin Doré propose des aliments de haute qualité pour vos volailles, disponibles en différentes formules pour le démarrage, la croissance et la finition. Nos produits sont élaborés à partir d’ingrédients soigneusement sélectionnés — maïs, soja, tourteaux et autres éléments nutritifs — pour assurer une croissance saine, une bonne performance et une viande de qualité.
+
+Nous mettons également à votre disposition les ingrédients bruts nécessaires pour créer vos propres mélanges adaptés à vos besoins spécifiques. Tous nos aliments et ingrédients sont disponibles en quantités flexibles et livrés dans des emballages sûrs et pratiques, avec des conseils techniques pour garantir le meilleur rendement de votre élevage.</p>
+                <ul> 
+                    <li>Démarrage</li> 
+                    <li>Croissance</li> 
+                    <li>Finition</li> 
+                    <li>Aliments spécialisés pour différentes races et besoins nutritionnels</li> 
+                    <li>Formules équilibrées pour une croissance optimale</li> 
+                    <li>Emballage pratique pour une utilisation facile</li> 
+                    <li>Conseils d’alimentation et de nutrition inclus</li> 
+                    <li>Options de livraison flexibles pour répondre à vos besoins</li> 
+                    <li>Engagement envers la qualité et la satisfaction du client</li> 
+                    <li>Disponibilité de produits en vrac ou emballés selon vos préférences</li> 
+                </ul> 
+            </article>
+
+            <article> 
+                <img src="images/ingredients.jpg" alt="Ingrédients"> 
+                <h3>Ingrédients & Formules alimentaires</h3> 
+                <ul> 
+                    <li>Maïs</li> 
+                    <li>Soja</li> 
+                    <li>Tourteaux</li> 
+                    <li>Concentrés</li>
+                    <li>Poudre d'os / coquille / son </li>
+                    <li>Formules équilibrées</li> 
+                    <li>Ingrédients de qualité pour une nutrition optimale</li>
+                    <li>Formules personnalisées pour répondre aux besoins spécifiques de votre élevage</li> 
+                    <li>Emballage pratique pour une utilisation facile</li> 
+                    <li>Conseils d’alimentation et de nutrition inclus</li> 
+                    <li>Options de livraison flexibles pour répondre à vos besoins</li> 
+                    <li>Engagement envers la qualité et la satisfaction du client</li> 
+                </ul> 
+            </article>
+
+            <article> 
+                <img src="images/livraison.jpg" alt="Livraison"> 
+                <h3>Livraison à domicile</h3> 
+                <p>Livraison rapide et sécurisée à domicile.</p> 
+                <p>Emballage soigné pour garantir la fraîcheur des produits.</p> 
+                <p>Options de livraison flexibles pour répondre à vos besoins.</p> 
+            </article> 
+
+            <article> 
+                <img src="images/fientedepoule.jpg" alt="Fientes de poulet">
+                <h3>Vente et livraison des fientes pour la fertilisation</h3> 
+                <p>Poussin Doré vous propose des fientes de poulet de qualité pour fertiliser vos champs.</p> 
+                <p>Nos fientes de poulet sont riches en nutriments essentiels pour améliorer la fertilité du sol et favoriser la croissance des cultures.</p> 
+                <p>Nous offrons des options de livraison flexibles pour répondre à vos besoins, que vous soyez un agriculteur, un jardinier ou une entreprise de paysagisme.</p> 
+                <p>En choisissant les fientes de poulet de Poussin Doré, vous bénéficiez d’un produit de qualité supérieure, d’un service de livraison fiable et d’un engagement envers la satisfaction du client.</p> 
+        </article>
+    </section>
+<!---Our services-->
+        <section>
+
+            <h2>Services d’accompagnement</h2>
+
+        </section>
+
+        
+
+    <section id="services" class="services">
+        <article>
+            <h3>Accompagnement technique</h3>
+            <p>Nous accompagnons les éleveurs tout au long de leur projet avicole, depuis le choix des poussins jusqu’à la commercialisation.</p>
+        </article>
+
+        <article>
+            <h3>Conseil en projet avicole</h3>
+            <p>Notre équipe experte conseille sur la conception, la gestion et l’optimisation de votre élevage pour assurer la rentabilité et la qualité des produits.</p>
+        </article>
+
+        <article>
+            <h3>Support technique</h3>
+            <p>Nous offrons un support technique continu pour résoudre les problèmes liés à l’alimentation, à la santé des volailles et à l’organisation de votre ferme.</p>
+        </article>
+</section>
+        </section>
+<!---Contact-->
+        <section id="contact" class="contact">
+            <h2>Contact</h2>
+
+    <form id="contactForm" method="POST" action="contact.php">
+        <label>Nom</label><br>
+        <input type="text" name="nom" id="nom" required><br>
+
+        <label>Email</label><br>
+        <input type="email" name="email" id="email" required><br>
+
+        <label>Commande</label><br>
+        <input type="text" name="commande" id="commande" required><br>
+
+        <label>Message</label><br>
+        <textarea name="message" id="message" rows="4" required></textarea><br>
+
+        <button type="submit" class="submitBar">Envoyer</button>
+</form>
+
+<p id="msg"></p>
+
+<div class="contact-info">
+
+    <p>
+        <i class="fa-solid fa-phone"></i>
+        <a href="tel:+237695708800">+237 695 708 800</a>
+    </p>
+
+    <p>
+        <i class="fa-brands fa-whatsapp"></i>
+        <a href="https://wa.me/237695708800" target="_blank">WhatsApp</a>
+    </p>
+
+    <p>
+        <i class="fa-solid fa-envelope"></i>
+        <a href="mailto:bakarii447@gmail.com">Envoyer un email</a>
+    </p>
+
+</div>
+     </section>
+
+    </div>
+
+    <!-- ASIDE PROMOTION -->
+    <aside class="promotion">
+        <h3>Promotion spéciale – Première production</h3>
+        <p>
+            La commande des <strong>5 000 poussins de la première production</strong>
+            servira de test.
+        </p>
+        <p>
+            Les <strong>premiers clients</strong> paieront
+            <strong>après la vente des poulets</strong>.
+        </p>
+        <p>
+            Une opportunité unique pour démarrer votre élevage
+            avec un minimum de risque.
+        </p>
+        <p><strong>Places limitées !</strong></p>
+        <a href="#contact" class="promo-btn">Commander maintenant</a>
+    </aside>
+
+</main>
+
+<!-- FOOTER -->
+<footer>
+    <p>&copy; 2026 Poussin Doré | Golden Chick</p>
+</footer>
+
+<a href="https://wa.me/237695708800" target="_blank"
+style="position:fixed;bottom:20px;right:20px;background:green;color:white;padding:10px;border-radius:50%;">
+💬
+</a>
+
+</body>
+</html>

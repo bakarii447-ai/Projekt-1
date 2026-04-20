@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Golden Chick</title>
+    <meta name="description" content="Golden Chick - Poultry production and sales in Cameroon">
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" href="Support.html">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<script>
+document.getElementById("contactForm").addEventListener("submit", function(e) {
+    let name = document.getElementById("nom").value.trim();
+    let email = document.getElementById("email").value.trim();
+    let message = document.getElementById("message").value.trim();
+
+    if (name === "" || email === "" || message === "") {
+        e.preventDefault();
+        document.getElementById("msg").innerText = "Please fill in all fields.";
+        document.getElementById("msg").style.color = "red";
+    } else {
+        document.getElementById("msg").innerText = "Sending...";
+    }
+});
+</script>
+
+<script>
+document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+    anchor.addEventListener('click', function (e) {
+        e.preventDefault();
+        document.querySelector(this.getAttribute('href')).scrollIntoView({
+            behavior: 'smooth'
+        });
+    });
+});
+</script>
+<body>
+
+<!-- HEADER -->
+<header class="header">
+    <div class="header-content">
+    <img src="images/logo.png" alt="Golden Chick Logo" class="logo">
+    <h1>Golden Chick</h1>
+    <p>Poultry company - Production, sales and delivery</p>
+</div>
+
+    <div class="lang">
+        <a href="#en">EN</a> | <a href="Poussin-Dore.html">FR</a>
+    </div>
+</header>
+
+<!-- NAV -->
+<nav>
+    <ul>
+        <li><a href="#en">Home</a></li>
+        <li><a href="#products">Products & Services</a></li>
+        <li><a href="#contact">Contact</a></li>
+        <li><a href='/support'>Support</a></li>
+    </ul>
+</nav>
+
+<!-- HERO -->
+<div class="hero">
+    <img src="images/aviculture.jpg" alt="Poultry farm">
+</div>
+
+<!-- MAIN with ASIDE -->
+<main class="main-container">
+
+    <!-- MAIN CONTENT -->
+    <div class="contenu-principal">
+
+        <section id="en">
+            <h2>About Us</h2>
+            <p>
+                Golden Chick is a dynamic and committed poultry company, specialized in the production,
+                sale, and delivery of high-quality poultry and food products.
+            </p>
+            <p>
+                The company is located in Cameroon, in the West region, Noun department,
+                in Foumban, behind the University of Fine Arts.
+            </p>
+            <p>
+                We have high-performance incubators and an industrial grinder-mixer capable
+                of producing up to 5 tons of feed per hour, ensuring a regular supply.
+            </p>
+            <p>
+                We also offer the sale and delivery of chicken manure for organic fertilization.
+            </p>
+            <p>
+                Our goal is to fight malnutrition by making animal proteins accessible.
+            </p>
+        </section>
+
+        <!-- PRODUCTS & SERVICES -->
+        <h2>Our Products and Services</h2>
+
+        <section id="products" class="produits">
+            <article> 
+                <img src="images/poussins.jpg" alt="Chicks"> 
+                <h3>Day-old Chicks</h3> 
+                <p>Golden Chick offers chicks raised under strictly controlled sanitary conditions to ensure excellent health and a good start for your flock. Available in different breeds and sizes to meet the specific needs of each farmer, beginner or professional. In addition to sales, we provide practical advice on raising, feeding, and caring for your poultry, helping our clients achieve successful and sustainable production. Chicks are carefully packaged in secure containers designed to ensure safe transport, reduce stress, and guarantee they arrive in perfect condition.</p> 
+            </article> 
+
+            <article> 
+                <img src="images/poulets.jpg" alt="Chicken"> 
+                <img src="images/un-bon-poulet-de-chair.jpg" alt="Chicken"> 
+                <h3>Broiler Chickens</h3> 
+                <p>We offer live or ready-to-eat chickens to meet the varied needs of our clients. Our poultry is raised in optimal conditions, respecting hygiene and animal welfare standards, ensuring tender, tasty, high-quality meat. Available in various sizes and weights for family, commercial, or event use. Ready-to-eat products are carefully packaged under strict hygienic conditions to ensure maximum freshness and safe storage. We also provide practical cooking tips and flexible delivery options for fast and reliable service.</p> 
+            </article> 
+
+            <article> 
+                <img src="images/aliment.jpg" alt="Feed"> 
+                <h3>Complete Feed</h3>
+                <p>Golden Chick provides high-quality feed for your poultry, available in different formulas for starter, growth, and finishing stages. Our products are made from carefully selected ingredients — corn, soy, cake, and other nutrients — ensuring healthy growth, good performance, and quality meat. Raw ingredients are also available for custom feed blends. All feed and ingredients are available in flexible quantities and delivered in safe, practical packaging with technical advice to maximize your farm’s performance.</p>
+                <ul> 
+                    <li>Starter</li> 
+                    <li>Growth</li> 
+                    <li>Finishing</li> 
+                    <li>Special feeds for different breeds and nutritional needs</li> 
+                    <li>Balanced formulas for optimal growth</li> 
+                    <li>Practical packaging for easy use</li> 
+                    <li>Feeding and nutrition advice included</li> 
+                    <li>Flexible delivery options</li> 
+                    <li>Quality and customer satisfaction commitment</li> 
+                    <li>Available in bulk or packaged as desired</li> 
+                </ul> 
+            </article>
+
+            <article> 
+                <img src="images/ingredients.jpg" alt="Ingredients"> 
+                <h3>Ingredients & Feed Formulas</h3> 
+                <ul> 
+                    <li>Corn</li> 
+                    <li>Soy</li> 
+                    <li>Cake</li> 
+                    <li>Concentrates</li>
+                    <li>Bone powder / shell / bran</li>
+                    <li>Balanced formulas</li> 
+                    <li>High-quality ingredients for optimal nutrition</li>
+                    <li>Custom formulas for specific farm needs</li> 
+                    <li>Practical packaging</li> 
+                    <li>Feeding and nutrition advice included</li> 
+                    <li>Flexible delivery options</li> 
+                    <li>Quality and customer satisfaction commitment</li> 
+                </ul> 
+            </article>
+
+            <article> 
+                <img src="images/livraison.jpg" alt="Delivery"> 
+                <h3>Home Delivery</h3> 
+                <p>Fast and secure home delivery.</p> 
+                <p>Careful packaging to ensure product freshness.</p> 
+                <p>Flexible delivery options to meet your needs.</p> 
+            </article> 
+
+            <article> 
+                <img src="images/fientedepoule.jpg" alt="Chicken manure">
+                <h3>Sale and Delivery of Manure for Fertilization</h3> 
+                <p>Golden Chick offers high-quality chicken manure for fertilizing your fields.</p> 
+                <p>Our chicken manure is rich in essential nutrients to improve soil fertility and support crop growth.</p> 
+                <p>We provide flexible delivery options for farmers, gardeners, or landscaping companies.</p> 
+                <p>By choosing Golden Chick’s manure, you benefit from a superior product, reliable delivery, and a commitment to customer satisfaction.</p> 
+        </article>
+    </section>
+
+        <!-- SERVICES -->
+        <section>
+            <h2>Support Services</h2>
+        </section>
+
+    <section id="services" class="services">
+        <article>
+            <h3>Technical Support</h3>
+            <p>We assist farmers throughout their poultry project, from choosing chicks to marketing.</p>
+        </article>
+
+        <article>
+            <h3>Poultry Project Consulting</h3>
+            <p>Our expert team advises on design, management, and optimization of your farm to ensure profitability and product quality.</p>
+        </article>
+
+        <article>
+            <h3>Continuous Technical Support</h3>
+            <p>We offer continuous technical support to solve problems related to feeding, poultry health, and farm organization.</p>
+        </article>
+</section>
+
+        <!-- CONTACT -->
+        <section id="contact" class="contact">
+            <h2>Contact</h2>
+
+    <form id="contactForm" method="POST" action="contact.php">
+        <label>Name</label><br>
+        <input type="text" name="nom" id="nom" required><br>
+
+        <label>Email</label><br>
+        <input type="email" name="email" id="email" required><br>
+
+        <label>Order</label><br>
+        <input type="text" name="commande" id="commande" required><br>
+
+        <label>Message</label><br>
+        <textarea name="message" id="message" rows="4" required></textarea><br>
+
+        <button type="submit" class="submitBar">Send</button>
+</form>
+
+<p id="msg"></p>
+
+<div class="contact-info">
+
+    <p>
+        <i class="fa-solid fa-phone"></i>
+        <a href="tel:+237695708800">+237 695 708 800</a>
+    </p>
+
+    <p>
+        <i class="fa-brands fa-whatsapp"></i>
+        <a href="https://wa.me/237695708800" target="_blank">WhatsApp</a>
+    </p>
+
+    <p>
+        <i class="fa-solid fa-envelope"></i>
+        <a href="mailto:bakarii447@gmail.com">Send Email</a>
+    </p>
+
+</div>
+     </section>
+
+    </div>
+
+    <!-- ASIDE PROMOTION -->
+    <aside class="promotion">
+        <h3>Special Promotion – First Production</h3>
+        <p>
+            Ordering the <strong>first 5,000 chicks</strong> will serve as a test.
+        </p>
+        <p>
+            The <strong>first customers</strong> will pay
+            <strong>after selling the chickens</strong>.
+        </p>
+        <p>
+            A unique opportunity to start your farm
+            with minimal risk.
+        </p>
+        <p><strong>Limited spots!</strong></p>
+        <a href="#contact" class="promo-btn">Order Now</a>
+    </aside>
+
+</main>
+
+<!-- FOOTER -->
+<footer>
+    <p>&copy; 2026 Golden Chick | Poussin Doré</p>
+</footer>
+
+<a href="https://wa.me/237695708800" target="_blank"
+style="position:fixed;bottom:20px;right:20px;background:green;color:white;padding:10px;border-radius:50%;">
+💬
+</a>
+
+</body>
+</html>
